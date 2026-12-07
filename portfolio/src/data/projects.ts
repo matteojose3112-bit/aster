@@ -34,7 +34,7 @@ export const projects: Project[] = [
     description:
       "A lightweight Go runtime for controlled model/tool execution, with a bounded provider-independent orchestration layer and explicit permission checks.",
     outcome:
-      "A bounded model/tool loop, OpenAI Responses API adapter, schema-validated tool inputs and outputs, default-deny permissions, deterministic text/CSV/CRM analysis, a read-only Sales Operations report, bounded CRM CSV inspection, and a guided workspace connected to a bearer-protected Go API on Render. Authenticated sample CSV inspection is verified; authenticated report generation and a real provider-backed model/tool cycle remain unverified. Early-stage project, not production-ready.",
+      "A bounded model/tool loop, OpenAI Responses API adapter, schema-validated tool inputs and outputs, default-deny permissions, deterministic text/CSV/CRM analysis, a read-only Sales Operations report, bounded CRM CSV inspection, and a guided workspace connected to a bearer-protected Go API on Render. Authenticated sample CSV inspection and sales report generation have both been exercised through the deployed workspace. A live provider-backed model/tool cycle remains blocked by the API account's lack of available credits. Early-stage project, not production-ready.",
     role: "Independent project · Runtime and permission design · Go development · Provider integration · Tool interfaces · Testing · Documentation",
     technologies: ["Go", "OpenAI Responses API", "net/http", "JSON Schema subset", "CLI", "HTTP API", "Render", "GitHub Pages", "GitHub Actions"],
     status: "Early-stage · v0.4 workflow",
@@ -48,10 +48,10 @@ export const projects: Project[] = [
     description:
       "A modular business-solutions workspace that brings practical research, document handling, data processing, text automation, and website-starter tasks together in one interface.",
     outcome:
-      "Five focused studios delivered through a FastAPI backend and lightweight JavaScript frontend. The project records 58 passing backend tests, GitHub Actions checks, and a public Render deployment. Production smoke tests passed for Research, Automation, and Development; live browser file-picker QA for Data and Documents remains outstanding.",
+      "Five focused studios delivered through a FastAPI backend and lightweight JavaScript frontend. The integrated backend suite passed 58 tests, and manual production browser QA on 2026-12-01 verified all five studio workflows and navigation using synthetic content. Data and Documents file-picker upload/download were exercised successfully; research output clearly identifies supplied-source limitations. The public Render deployment may sleep on its free tier.",
     role: "Independent project · Product and workflow design · Full-stack development · API implementation · Testing · Deployment · Documentation",
     technologies: ["Python", "FastAPI", "JavaScript", "HTML", "CSS", "pytest", "GitHub Actions", "Render"],
-    status: "Deployed MVP · QA follow-up",
+    status: "Deployed MVP · manual QA complete",
     featured: true,
     github: "https://github.com/matteojose3112-bit/solution-studio",
     demo: "https://solution-studio-secb.onrender.com",
@@ -63,10 +63,10 @@ export const projects: Project[] = [
     description:
       "An operations dashboard for teams that need a practical view of tasks, exceptions, account health, and performance against operating targets.",
     outcome:
-      "Supabase authentication and workspace-scoped task and exception reads and status updates, role-aware controls, overdue detection, KPI comparisons, search, and filters. Account health, KPI snapshots, and recent activity use illustrative sample data; shared-workspace and live authorization validation remain outstanding. Not yet production-validated.",
+      "Supabase authentication, workspace-scoped task and exception workflows, multi-workspace switching, ownership protections, and account-management application code are merged to main and deployed. The hosted account migration has not been applied to Supabase, so account workflows remain unvalidated against the hosted database. KPI snapshots and recent activity remain illustrative; hosted multi-identity authorization and production validation are outstanding.",
     role: "Independent project · Operations workflow design · Product development · Frontend engineering · Data modeling · Supabase integration",
     technologies: ["React", "TypeScript", "Vite", "Supabase", "PostgreSQL", "GitHub Actions", "GitHub Pages"],
-    status: "Live MVP",
+    status: "Deployed MVP · hosted validation pending",
     featured: true,
     github: "https://github.com/matteojose3112-bit/opsflow",
     demo: "https://matteojose3112-bit.github.io/opsflow/",
@@ -91,10 +91,10 @@ export const projects: Project[] = [
     description:
       "A personal-finance workspace that models the everyday money lifecycle: account balances, income and expenses, CSV-based transaction intake, budgets, savings goals, recurring obligations, transfers, and investment holdings.",
     outcome:
-      "Implemented account-linked ledger calculations, integer-minor-unit money arithmetic, and paired internal transfers that reconcile account balances without distorting income or expense totals. The transaction workflow supports bounded CSV import, column mapping, validation previews, exact-duplicate detection, conservative possible-match review with explicit keep-or-skip decisions, and a timestamped import activity trail. Spreadsheet-safe CSV export and recurring-rule creation/pause controls are also in place; recurring rules remain reminders and do not post transactions automatically. The published demo uses illustrative data and browser-local persistence: production authentication, hosted user records, live bank/brokerage feeds, market pricing, and trade execution are not provided.",
+      "Implemented account-linked ledger calculations, integer-minor-unit money arithmetic, and paired internal transfers that reconcile account balances without distorting income or expense totals. The transaction workflow supports bounded CSV import, column mapping, validation previews, exact-duplicate detection, conservative possible-match review with explicit keep-or-skip decisions, and a timestamped import activity trail. Spreadsheet-safe CSV export and recurring-rule creation/pause controls are also in place; recurring rules remain reminders and do not post transactions automatically. The published GitHub Pages demo remains an illustrative, browser-local application; it does not connect to production accounts, banks, brokerages, live market data, or trade execution. Separately, the repository contains a FastAPI/React platform foundation under active development, with currency, exact-money ledger, reconciliation, and portfolio-accounting work tracked across feature branches and open pull requests. Those backend capabilities are not presented as live functionality of the public demo.",
     role: "Independent project · Personal-finance product design · Financial domain modeling · Ledger and data workflows · Validation and reconciliation · Test development · Documentation",
     technologies: ["JavaScript", "HTML5", "CSS3", "Vite", "Vitest", "Integer Minor-Unit Arithmetic", "CSV Processing", "Browser Storage", "GitHub Actions", "GitHub Pages"],
-    status: "Active development · v0.4",
+    status: "Public demo · platform development",
     featured: true,
     github: "https://github.com/matteojose3112-bit/fintrack",
     demo: "https://matteojose3112-bit.github.io/fintrack/",
