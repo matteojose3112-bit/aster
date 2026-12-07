@@ -1,3 +1,18 @@
+## [Unreleased] — Portfolio accuracy refresh — 2026-12-07
+
+### Updated
+- Reconciled AgentForge's portfolio summary with verified authenticated CSV inspection and Sales Operations report generation; retained the live provider billing blocker.
+- Recorded Solution Studio's completed 2026-12-01 manual browser QA across all five studios, including Data and Documents file-picker workflows.
+- Updated OpsFlow's status to reflect merged/deployed multi-workspace, ownership-protection, and account-management application code while preserving the hosted Supabase validation boundary.
+- Clarified that FinTrack's public demo remains browser-local and illustrative, while newer backend/portfolio capabilities are separate platform development.
+- Updated the README, structured project cards, Solution Studio case study, and roadmap to match the linked repositories.
+- Recorded successful Aster dependency/security audit, lint, production build, and GitHub Pages deployment runs for commit `82f52b2` (runs #12 and #126); manual browser/accessibility verification remains outstanding.
+
+### Scope
+- Documentation and project metadata only; no application features, hosted services, databases, or production data were changed.
+
+---
+
 # Changelog
 
 ## [Unreleased] — Portfolio documentation maintenance — 2026-11-27
