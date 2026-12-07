@@ -110,7 +110,7 @@ Latest accessibility refinements and documentation closeout are committed on `ma
 - [x] State that recurring rules are reminders rather than automatic postings.
 - [x] Keep the browser-local demo and unavailable production integrations clearly distinguished.
 - [x] Synchronize the structured project data, README, and changelog.
-- [ ] Run fresh lint/build and verify the latest GitHub Actions deployment.
+- [x] Run fresh lint/build and verify the GitHub Actions deployment on commit `82f52b2` (CI run #12; Pages deployment run #126, both successful). The subsequent 2026-12-07 documentation refresh also passed lint and production build in deployment run #131; its Pages publication was still processing at the time of review.
 
 
 ## Maintenance review — 2026-12-07
