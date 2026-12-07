@@ -6,7 +6,7 @@
 
 - **Repository:** https://github.com/matteojose3112-bit/solution-studio
 - **Live demo:** https://solution-studio-secb.onrender.com
-- **Status:** Deployed MVP · QA follow-up
+- **Status:** Deployed MVP · manual browser QA complete (2026-12-01)
 - **Role:** Product development, full-stack engineering, API design, workflow design, testing, deployment, and documentation
 
 ## Problem and goals
@@ -34,12 +34,13 @@ The FastAPI application serves the frontend and API from one Render web service.
 ## Verification
 
 - The integrated backend test suite passed 58 tests, including API-level CSV upload/inspection/cleanup/export and TXT upload/extraction coverage.
-- GitHub Actions previously passed the backend suite and frontend JavaScript syntax checks.
-- Production browser smoke testing confirmed the API-connected state, all five studios rendering, and no visible application errors.
-- Research report generation and Markdown download control passed.
-- Automation preview, approval, execution, and output/workflow controls passed.
-- Development website ZIP generation passed.
-- Data and Documents upload controls were inspected, but actual browser file-picker upload/download remains unverified because the browser automation environment cannot attach local files to file inputs.
+- GitHub Actions CI passed the backend suite and frontend JavaScript syntax checks.
+- Manual production browser QA was completed on 2026-12-01 using synthetic test content. All five studios and navigation between them were verified without visible application errors.
+- Research report generation, key points, linked references, limitation notice, and Markdown export passed.
+- Automation preview, approval checkpoint, execution log, output download, and workflow JSON export passed.
+- Development website starter generation and ZIP download passed.
+- Data Studio CSV/XLSX file selection, preview, inspection, cleanup, download, and column transformations passed.
+- Documents Studio DOCX file selection, processing, and downloaded output passed.
 
 ## Security and limitations
 
@@ -49,8 +50,7 @@ The FastAPI application serves the frontend and API from one Render web service.
 - Document processing extracts text and metadata; it is not a full document editor or converter.
 - Generated websites are static starter projects, not hosted services.
 - Uploads are in-memory and are not persisted.
-- Live browser file-picker QA for Data and Documents remains an open verification item.
 
 ## Outcome and next steps
 
-Solution Studio demonstrates a complete first-version modular application, a public deployment, automated backend coverage, and several successful live browser workflows. The remaining release-readiness task is to exercise CSV/XLSX and document uploads through a real browser file picker and confirm the resulting downloads. Until then, the project is presented accurately as a deployed MVP with QA follow-up.
+Solution Studio demonstrates a complete first-version modular application, a public deployment, automated backend coverage, and several successful live browser workflows. The five-studio manual browser QA scope is complete. Continue to treat the project as a deployed first-version MVP rather than a production-certified platform; its documented workflow and data-processing limitations remain in force.
