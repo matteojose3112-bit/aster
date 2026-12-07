@@ -2,7 +2,7 @@
 
 Aster is the personal portfolio and development record for professional experience and independent software work. This roadmap tracks the portfolio's own scope; individual application roadmaps remain in their respective repositories.
 
-**Current status: Core scope complete · Ready for maintenance; final verification follow-ups remain**
+**Current status: Core scope complete · Ready for maintenance; automated CI/deployment verified, manual accessibility follow-ups remain**
 
 The active collection contains six project cards across six repositories: Aster, AgentForge, Solution Studio, OpsFlow, ClientPulse, and FinTrack. That is Aster plus five independent software projects. FinTrack's current card links to its standalone repository and live browser-local demo.
 
@@ -19,7 +19,7 @@ The active collection contains six project cards across six repositories: Aster,
 
 ## Phase 2 — Professional Profile & Portfolio Accuracy
 
-**Status: Final source review complete · Manual and fresh automated verification remain**
+**Status: Source review and latest automated CI/deployment passed · Manual verification remains**
 
 - [x] Present professional roles, employers, locations, dates, responsibilities, tools, and approximate impact metrics.
 - [x] Align About with Revenue Operations, Business Operations, CRM, Customer Success, and Analytics.
@@ -82,11 +82,11 @@ Aster should remain in maintenance mode. Reopen work only for a concrete correct
 - [x] Confirm the corrected muted-text color has approximately 8.1:1 source-calculated contrast against the page background.
 - [x] Confirm reduced-motion handling is present in the stylesheet and custom cursor effect.
 - [x] Confirm the GitHub Pages workflow is configured to install dependencies, lint, build, and deploy.
-- [ ] Run a fresh `npm ci`, `npm run lint`, and `npm run build` and confirm the latest GitHub Actions result.
+- [x] Confirm GitHub Actions dependency/security audit, lint, and production build on commit `82f52b2` (run #12); confirm GitHub Pages deployment (run #126).
 - [ ] Test the live site at desktop, tablet, and mobile sizes.
 - [ ] Verify rendered contrast, full keyboard operation, screen-reader behavior, and live project/contact links.
 
-The fresh build/workflow and live browser checks could not be completed in this review environment. The browser-testing service could not start because its available wallet balance was insufficient. These items remain explicit verification follow-ups; none is represented as a passed test. They do not require additional feature development and do not prevent moving on to the next repository.
+The 2026-11-27 GitHub Actions runs verified dependency installation, security audit, lint, production build, and GitHub Pages deployment. Manual live viewport, rendered accessibility, keyboard, and assistive-technology checks remain explicit follow-ups; automated CI is not represented as a substitute for those checks.
 
 A successful automated build or deployment is not a substitute for manual browser and accessibility verification.
 
@@ -113,6 +113,14 @@ Latest accessibility refinements and documentation closeout are committed on `ma
 - [ ] Run fresh lint/build and verify the latest GitHub Actions deployment.
 
 
-## Maintenance review — 2026-11-27
+## Maintenance review — 2026-12-07
 
-The current collection is six project cards across six repositories (Aster plus five independent projects). FinTrack is included again as of the 2026-11-24/25 updates; older changelog entries describing its removal are historical and superseded. Aster's core scope remains complete and in maintenance mode. Fresh lint/build, live viewport, keyboard, contrast and assistive-technology checks remain unverified follow-ups.
+The current collection is six project cards across six repositories (Aster plus five independent projects). Project cards and README descriptions were reconciled with the latest verified repository status:
+
+- AgentForge: authenticated CSV inspection and Sales Operations report generation are both verified through the deployed workspace; live provider validation remains blocked by API credits.
+- Solution Studio: manual production browser QA for all five studios, including Data and Documents file-picker workflows, completed on 2026-12-01.
+- OpsFlow: multi-workspace access, ownership protections, and account-management application code are merged to `main` and deployed; hosted account-schema activation and multi-identity validation remain outstanding.
+- FinTrack: the public demo remains browser-local and illustrative; newer financial-platform capabilities are tracked separately in the repository's active feature work.
+- Aster: the latest reviewed commit passed the dependency/security audit, lint, production build, and GitHub Pages deployment. Manual viewport, keyboard, rendered contrast, and assistive-technology checks remain unverified.
+
+Aster remains in maintenance mode. This update corrects portfolio claims and records evidence; it does not add product features or imply production certification.
