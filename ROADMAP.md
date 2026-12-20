@@ -129,5 +129,16 @@ Aster remains in maintenance mode. This update corrects portfolio claims and rec
 ## Maintenance follow-up — 2026-12-20
 
 - [x] Align Dependabot's npm directory with the actual `portfolio/` application root.
-- [ ] Confirm the next scheduled Dependabot run can resolve the portfolio manifest and lockfile.
+- [x] Confirm Dependabot resolves the npm manifest and lockfile from `/portfolio`; the 2026-12-20 npm update workflow completed successfully.
 - [ ] Keep manual responsive, keyboard, contrast, and assistive-technology verification open until actually completed.
+
+
+### Dependency automation verification — 2026-12-20
+
+- [x] Confirm npm Dependabot update workflow for `/portfolio` completed successfully on current `master` head `c806997`.
+- [x] Confirm GitHub Actions Dependabot update workflow completed successfully on the same head.
+- [x] Confirm GitHub Pages deployment completed successfully on the same head.
+- [ ] Review the eleven open Dependabot pull requests individually for compatibility before merging.
+- [ ] Complete manual responsive, keyboard, rendered-contrast, and assistive-technology checks; automated CI does not replace these.
+
+No application source, deployment configuration, or production data was changed in this maintenance pass.
