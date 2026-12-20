@@ -1,3 +1,17 @@
+## [Unreleased] — Dependency automation verification — 2026-12-20
+
+### Verified
+- Confirmed the npm Dependabot directory correction targets `/portfolio`, where the application manifest and lockfile are maintained.
+- Confirmed the npm update workflow and GitHub Actions update workflow both completed successfully on current `master` head `c806997`.
+- Confirmed the GitHub Pages deployment workflow completed successfully on the same commit.
+- Recorded eleven open Dependabot pull requests for separate compatibility review; no dependency PRs were merged.
+
+### Scope
+- Documentation-only maintenance. No application source, deployment configuration, or production data was changed.
+- Manual responsive, keyboard, rendered-contrast, and assistive-technology verification remains outstanding.
+
+---
+
 ## [Unreleased] — Portfolio accuracy refresh — 2026-12-07
 
 ### Updated
