@@ -191,3 +191,8 @@ The active portfolio contains six cards across six repositories: Aster plus Agen
 ## Maintenance review — 2026-12-20
 
 The portfolio application and its npm manifest live in `portfolio/`. Dependabot's npm update directory has been aligned with that location; the next scheduled dependency update should confirm the configuration. The repository remains in maintenance mode, and manual responsive/accessibility verification is still an open follow-up.
+
+
+## Maintenance review — 2026-12-20
+
+The npm Dependabot directory correction is now verified: the 2026-12-20 npm update workflow for `/portfolio` and GitHub Actions update workflow both completed successfully on the current `master` head. The GitHub Pages deployment workflow also completed successfully on that same commit. Eleven Dependabot pull requests remain open for individual compatibility and workflow review; none were merged during this maintenance pass. A fresh successful deployment does not close the manual responsive, keyboard, rendered-contrast, or assistive-technology checks recorded in the roadmap.
