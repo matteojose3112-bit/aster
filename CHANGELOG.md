@@ -367,3 +367,9 @@ Aster is the foundation for future software projects, experiments, milestones, a
 - Refreshed the README to reflect the current seven-repository portfolio and Aster's maintenance status.
 - Reviewed the roadmap and clarified that portfolio maintenance and evidence-backed project updates take priority over adding features.
 - Reconfirmed that manual viewport, contrast, and keyboard checks remain open maintenance tasks.
+
+
+## 2026-12-20 — Dependency automation correction
+
+- Corrected the Dependabot npm update directory from the repository root to `/portfolio`, where the application manifest and lockfile are maintained.
+- The previous scheduled update failed because `/package.json` did not exist. The corrected configuration still requires confirmation on the next scheduled run.
