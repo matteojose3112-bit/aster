@@ -186,3 +186,8 @@ Added **FinTrack** back to Section 02 — Selected work as the sixth project car
 ## Documentation maintenance — 2026-11-27
 
 The active portfolio contains six cards across six repositories: Aster plus AgentForge, Solution Studio, OpsFlow, ClientPulse and FinTrack. FinTrack is an independent repository and its Aster card describes a browser-local demo with illustrative data. Aster itself remains in maintenance mode. Fresh lint/build and live responsive/accessibility checks are not claimed as passed by this documentation review.
+
+
+## Maintenance review — 2026-12-20
+
+The portfolio application and its npm manifest live in `portfolio/`. Dependabot's npm update directory has been aligned with that location; the next scheduled dependency update should confirm the configuration. The repository remains in maintenance mode, and manual responsive/accessibility verification is still an open follow-up.
