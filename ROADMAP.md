@@ -124,3 +124,10 @@ The current collection is six project cards across six repositories (Aster plus 
 - Aster: the latest reviewed commit passed the dependency/security audit, lint, production build, and GitHub Pages deployment. Manual viewport, keyboard, rendered contrast, and assistive-technology checks remain unverified.
 
 Aster remains in maintenance mode. This update corrects portfolio claims and records evidence; it does not add product features or imply production certification.
+
+
+## Maintenance follow-up — 2026-12-20
+
+- [x] Align Dependabot's npm directory with the actual `portfolio/` application root.
+- [ ] Confirm the next scheduled Dependabot run can resolve the portfolio manifest and lockfile.
+- [ ] Keep manual responsive, keyboard, contrast, and assistive-technology verification open until actually completed.
