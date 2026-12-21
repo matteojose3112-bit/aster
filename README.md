@@ -196,3 +196,12 @@ The portfolio application and its npm manifest live in `portfolio/`. Dependabot'
 ## Maintenance review — 2026-12-20
 
 The npm Dependabot directory correction is now verified: the 2026-12-20 npm update workflow for `/portfolio` and GitHub Actions update workflow both completed successfully on the current `master` head. The GitHub Pages deployment workflow also completed successfully on that same commit. Eleven Dependabot pull requests remain open for individual compatibility and workflow review; none were merged during this maintenance pass. A fresh successful deployment does not close the manual responsive, keyboard, rendered-contrast, or assistive-technology checks recorded in the roadmap.
+
+
+## Maintenance review — 2026-12-21
+
+- Reviewed the React/TypeScript portfolio entry point, structured six-project data, Vite deployment path, CI, and GitHub Pages workflow.
+- Hardened `.github/workflows/ci.yml`: reduced repository permissions from write to read-only, removed the CI step that ran `npm audit fix`, and removed automatic commits/pushes of generated lockfile changes to pull-request branches. Dependency updates now remain explicit and reviewable.
+- The previous portfolio Pages deployment succeeded on commit `5a9005b`; the new CI hardening and documentation commits require their own workflow confirmation.
+- Eleven Dependabot PRs remain open for individual review. No dependency PRs were merged.
+- Manual responsive, keyboard, rendered-contrast, screen-reader, and assistive-technology checks remain open. No project application features or production data were changed.
