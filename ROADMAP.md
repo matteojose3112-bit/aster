@@ -142,3 +142,12 @@ Aster remains in maintenance mode. This update corrects portfolio claims and rec
 - [ ] Complete manual responsive, keyboard, rendered-contrast, and assistive-technology checks; automated CI does not replace these.
 
 No application source, deployment configuration, or production data was changed in this maintenance pass.
+
+
+## Maintenance review — 2026-12-21
+
+- Reviewed the React/TypeScript portfolio entry point, structured six-project data, Vite deployment path, CI, and GitHub Pages workflow.
+- Hardened `.github/workflows/ci.yml`: reduced repository permissions from write to read-only, removed the CI step that ran `npm audit fix`, and removed automatic commits/pushes of generated lockfile changes to pull-request branches. Dependency updates now remain explicit and reviewable.
+- The previous portfolio Pages deployment succeeded on commit `5a9005b`; the new CI hardening and documentation commits require their own workflow confirmation.
+- Eleven Dependabot PRs remain open for individual review. No dependency PRs were merged.
+- Manual responsive, keyboard, rendered-contrast, screen-reader, and assistive-technology checks remain open. No project application features or production data were changed.
