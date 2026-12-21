@@ -396,3 +396,7 @@ Aster is the foundation for future software projects, experiments, milestones, a
 - The previous portfolio Pages deployment succeeded on commit `5a9005b`; the new CI hardening and documentation commits require their own workflow confirmation.
 - Eleven Dependabot PRs remain open for individual review. No dependency PRs were merged.
 - Manual responsive, keyboard, rendered-contrast, screen-reader, and assistive-technology checks remain open. No project application features or production data were changed.
+
+## Dependency audit follow-up — 2026-12-21
+
+The hardened CI workflow correctly retains `npm audit --audit-level=high` as a blocking check. Its run on the updated `master` workflow failed at the audit step before lint/build, reporting the same critical `cross-spawn` advisory and vulnerable `minimatch` and `semver` versions observed in ClientPulse. This is a dependency-tree issue, not evidence of an application build failure. Keep the audit gate enabled and review the existing Dependabot update PRs or a dedicated lockfile remediation before treating CI as green; do not auto-commit `npm audit fix` output from CI.
