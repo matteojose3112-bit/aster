@@ -95,11 +95,14 @@ Run these commands from the `portfolio/` directory:
 
 ```bash
 npm ci
+npm audit --audit-level=high
 npm run lint
 npm run build
 ```
 
-The latest reviewed `master` commit (`82f52b2`, 2026-11-27) passed the GitHub Actions dependency/security audit, ESLint, and production build (run #12). The GitHub Pages deployment workflow also completed successfully (run #126). This verifies the automated pipeline at that commit; manual desktop/tablet/mobile, keyboard, rendered contrast, and assistive-technology checks remain outstanding.
+The latest recorded CI security run on `master` (2026-12-21, run [#50901121533](https://github.com/matteojose3112-bit/aster/actions/runs/50901121533)) stopped at `npm audit`: it reported critical `cross-spawn`, high `minimatch`, and moderate `semver` advisories before lint and build could run. This is an unresolved dependency-tree issue, not a confirmed application-code failure. The GitHub Pages deployment completed successfully on the later `master` head (run [#50901452652](https://github.com/matteojose3112-bit/aster/actions/runs/50901452652)); deployment success does not mean the security audit passed. Review the open Dependabot updates and rerun the full checks after a compatible dependency remediation.
+
+Manual desktop/tablet/mobile, keyboard, rendered-contrast, and assistive-technology checks also remain outstanding.
 
 ## Project Structure
 
