@@ -400,3 +400,12 @@ Aster is the foundation for future software projects, experiments, milestones, a
 ## Dependency audit follow-up — 2026-12-21
 
 The hardened CI workflow correctly retains `npm audit --audit-level=high` as a blocking check. Its run on the updated `master` workflow failed at the audit step before lint/build, reporting the same critical `cross-spawn` advisory and vulnerable `minimatch` and `semver` versions observed in ClientPulse. This is a dependency-tree issue, not evidence of an application build failure. Keep the audit gate enabled and review the existing Dependabot update PRs or a dedicated lockfile remediation before treating CI as green; do not auto-commit `npm audit fix` output from CI.
+
+## Maintenance review — 2026-12-22
+
+- Rechecked the default `master` branch, six-project collection, deployment workflow, CI workflow, and current open dependency updates.
+- Confirmed the CI workflow uses read-only repository permissions and no longer runs automatic dependency fixes or pushes generated lockfile changes.
+- Recorded the latest security-audit result accurately: run [#50901121533](https://github.com/matteojose3112-bit/aster/actions/runs/50901121533) stopped before lint/build because the installed dependency tree contains critical `cross-spawn`, high `minimatch`, and moderate `semver` advisories.
+- Confirmed the later GitHub Pages deployment completed successfully (run [#50901452652](https://github.com/matteojose3112-bit/aster/actions/runs/50901452652)); this does not clear the separate audit failure.
+- Kept all eleven Dependabot pull requests open for individual compatibility review. No dependency updates were merged.
+- No application features, production data, deployment settings, or dependency versions were changed in this review. Manual responsive and accessibility checks remain open.
