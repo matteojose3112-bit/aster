@@ -2,7 +2,7 @@
 
 Aster is the personal portfolio and development record for professional experience and independent software work. This roadmap tracks the portfolio's own scope; individual application roadmaps remain in their respective repositories.
 
-**Current status: Core scope complete · Ready for maintenance; automated CI/deployment verified, manual accessibility follow-ups remain**
+**Current status: Core scope complete · Maintenance mode; Pages deployment succeeds, dependency audit is currently blocked, manual accessibility follow-ups remain**
 
 The active collection contains six project cards across six repositories: Aster, AgentForge, Solution Studio, OpsFlow, ClientPulse, and FinTrack. That is Aster plus five independent software projects. FinTrack's current card links to its standalone repository and live browser-local demo.
 
