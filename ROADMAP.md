@@ -45,7 +45,7 @@ The active collection contains six project cards across six repositories: Aster,
 - [x] AgentForge — controlled Go model/tool runtime and read-only Sales Operations workflow.
 - [x] Solution Studio — modular business-solutions workspace.
 - [x] OpsFlow — operations dashboard with Supabase-backed task and exception workflows.
-- [x] ClientPulse — frontend-only customer-success dashboard with browser-local persistence.
+- [x] ClientPulse — deployed browser-local customer-success dashboard; separate tested HubSpot OAuth/read-only backend foundation is not deployed or connected to the public frontend.
 - [x] FinTrack — browser-local personal-finance workspace with account-linked ledger balances, exact-precision money arithmetic, reviewed CSV imports and reconciliation, import audit history, spreadsheet-safe exports, paired transfers, and recurring-rule controls.
 - [x] Maintain a repository and live-demo link where one exists.
 - [x] Keep project descriptions grounded in implemented functionality and known limitations.
