@@ -409,3 +409,10 @@ The hardened CI workflow correctly retains `npm audit --audit-level=high` as a b
 - Confirmed the later GitHub Pages deployment completed successfully (run [#50901452652](https://github.com/matteojose3112-bit/aster/actions/runs/50901452652)); this does not clear the separate audit failure.
 - Kept all eleven Dependabot pull requests open for individual compatibility review. No dependency updates were merged.
 - No application features, production data, deployment settings, or dependency versions were changed in this review. Manual responsive and accessibility checks remain open.
+
+
+## ClientPulse integration status correction — 2026-12-25
+
+- Updated the Aster project card, README, and roadmap to distinguish ClientPulse's deployed browser-local frontend from its separate backend integration foundation.
+- Documented the existing authenticated HubSpot OAuth flow, encrypted token storage, and tested read-only CRM endpoints without implying that the backend is deployed or connected to the public demo.
+- No application functionality, credentials, hosted services, or customer data were changed.
