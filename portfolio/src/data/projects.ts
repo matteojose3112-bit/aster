@@ -75,11 +75,11 @@ export const projects: Project[] = [
     title: "ClientPulse",
     category: "Customer Success / CRM Operations",
     description:
-      "A frontend-only customer-success dashboard for exploring illustrative account health, identifying potential risks, and organizing customer follow-up in a single browser.",
+      "A customer-success dashboard prototype for exploring account health, identifying potential risks, and organizing customer follow-up, with a browser-local frontend and a separate HubSpot integration foundation.",
     outcome:
-      "A single-browser MVP with illustrative customer records, editable health statuses and scores, portfolio metrics, risk summaries, a static sample activity feed, search and filters, and local-storage persistence. It has no authentication, backend, database, multi-user sync, or live CRM integration; records are demonstration data only.",
-    role: "Independent project · Customer-success workflow design · Product development · Frontend engineering · Data modeling",
-    technologies: ["React", "TypeScript", "Vite", "Tailwind CSS", "Local Storage", "GitHub Pages"],
+      "The deployed single-browser MVP uses illustrative customer records, editable health statuses and scores, portfolio metrics, risk summaries, a static sample activity feed, search and filters, and local-storage persistence. A separate backend foundation includes authenticated HubSpot OAuth, encrypted token storage, and read-only CRM endpoints with automated tests; it is not deployed or connected to the public frontend. No live CRM data, multi-user sync, or production backend is currently available.",
+    role: "Independent project · Customer-success workflow design · Product development · Frontend engineering · Backend integration foundation · Data modeling",
+    technologies: ["React", "TypeScript", "Vite", "Tailwind CSS", "Node.js", "HubSpot API", "OAuth", "PostgreSQL", "GitHub Pages"],
     status: "Live MVP",
     featured: true,
     github: "https://github.com/matteojose3112-bit/clientpulse",
