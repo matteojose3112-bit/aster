@@ -2,6 +2,22 @@
 
 Aster is my evolving software portfolio, development record, and foundation for future projects. It documents the projects I build, the skills I develop, and the learning behind the work.
 
+## Project overview
+
+**Problem:** Employers and clients need a clear way to assess practical skills, professional experience, and the work behind a portfolio—not just a list of technologies.
+
+**Solution:** Aster is a responsive professional portfolio that brings together selected software projects, business and operations experience, technical skills, and contact channels in one place.
+
+**Who it serves:** Recruiters, hiring managers, prospective freelance clients, and collaborators evaluating business-systems, operations, CRM, automation, and software-development capabilities.
+
+**Key features:** Project collection and case-study links; professional experience; skills/toolkit catalogue; responsive navigation; contact links; accessible interaction foundations; automated build and deployment workflow.
+
+**Technologies:** React, TypeScript, Vite, Tailwind CSS, ESLint, GitHub Actions, and GitHub Pages.
+
+**Screenshots:** The live portfolio is the current visual reference: [Open Aster](https://matteojose3112-bit.github.io/aster/). Dedicated README screenshots have not yet been added; they should be captured from the current deployed site rather than represented with mockups.
+
+
+
 ## Live Site
 
 **https://matteojose3112-bit.github.io/aster/**
