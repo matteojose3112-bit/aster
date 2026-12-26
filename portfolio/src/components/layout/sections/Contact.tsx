@@ -13,12 +13,12 @@ function Contact() {
     {
       label: "Upwork",
       detail: "Freelance projects",
-      href: "https://www.upwork.com/freelancers/~016feff03a0c8dbb71?mp_source=share",
+      href: "https://www.upwork.com/freelancers/~016feff03a0c8dbb71",
     },
     {
       label: "Fiverr",
       detail: "Freelance services",
-      href: "https://www.fiverr.com/s/p3311zN",
+      href: "https://www.fiverr.com/s/50AzyLb",
     },
   ];
 
