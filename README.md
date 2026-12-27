@@ -14,9 +14,19 @@ Aster is my evolving software portfolio, development record, and foundation for 
 
 **Technologies:** React, TypeScript, Vite, Tailwind CSS, ESLint, GitHub Actions, and GitHub Pages.
 
-**Screenshots:** The live portfolio is the current visual reference: [Open Aster](https://matteojose3112-bit.github.io/aster/). Dedicated README screenshots have not yet been added; they should be captured from the current deployed site rather than represented with mockups.
+## Screenshots
 
+The following captures show the Aster portfolio interface. Open the [screenshots folder](./docs/screenshots/) to view the original image files.
 
+![Aster screenshot 1](docs/screenshots/aster%201.png)
+
+![Aster screenshot 2](docs/screenshots/aster%202.png)
+
+![Aster screenshot 3](docs/screenshots/aster%203.png)
+
+![Aster screenshot 4](docs/screenshots/aster%204.png)
+
+![Aster screenshot 5](docs/screenshots/aster%205.png)
 
 ## Live Site
 
