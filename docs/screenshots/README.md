@@ -1,18 +1,13 @@
-# Project Screenshots
+# Aster Screenshots
 
-Store approved, current screenshots of the application in this directory.
+Approved screenshots of the current Aster portfolio interface are stored in this directory.
 
-## Suggested files
+## Images
 
-- `01-overview.png` — primary dashboard or home screen
-- `02-workflow.png` — the main workflow or feature in action
-- `03-details.png` — a useful detail, reporting, settings, or secondary view
+- [aster 1.png](./aster%201.png)
+- [aster 2.png](./aster%202.png)
+- [aster 3.png](./aster%203.png)
+- [aster 4.png](./aster%204.png)
+- [aster 5.png](./aster%205.png)
 
-## Screenshot guidelines
-
-- Capture the current version of the project.
-- Use clear, readable images with sensitive information removed.
-- Prefer PNG or WebP; keep file sizes reasonable.
-- Update the project's root README when screenshots are added so the images appear in the project overview.
-
-No screenshots have been added by this placeholder file alone.
+The images are embedded in the [root README](../../README.md) for a quick project overview.
