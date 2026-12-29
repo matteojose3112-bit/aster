@@ -19,7 +19,7 @@ The active collection contains six project cards across six repositories: Aster,
 
 ## Phase 2 — Professional Profile & Portfolio Accuracy
 
-**Status: Source review and latest automated CI/deployment passed · Manual verification remains**
+**Status: Lint/build and Pages deployment passed on latest main run · Dependency audit and manual verification remain open**
 
 - [x] Present professional roles, employers, locations, dates, responsibilities, tools, and approximate impact metrics.
 - [x] Align About with Revenue Operations, Business Operations, CRM, Customer Success, and Analytics.
@@ -157,3 +157,16 @@ No application source, deployment configuration, or production data was changed 
 The hardened CI workflow correctly retains `npm audit --audit-level=high` as a blocking check. Its run on the updated `master` workflow failed at the audit step before lint/build, reporting the same critical `cross-spawn` advisory and vulnerable `minimatch` and `semver` versions observed in ClientPulse. This is a dependency-tree issue, not evidence of an application build failure. Keep the audit gate enabled and review the existing Dependabot update PRs or a dedicated lockfile remediation before treating CI as green; do not auto-commit `npm audit fix` output from CI.
 
 - [ ] Resolve the audited `cross-spawn` and `minimatch` advisories (and the moderate `semver` advisory) through reviewed dependency changes, then rerun audit, lint, and build.
+
+
+## Maintenance review — 2026-12-28
+
+Aster remains in maintenance mode. This review focused on the latest dependency-audit failure and the outstanding manual portfolio QA gate; no product features or hosted settings were changed.
+
+- [x] Confirm the latest `master` CI run installed dependencies, passed ESLint, and built the production bundle.
+- [x] Capture the exact blocking audit findings from CI: critical `cross-spawn` 7.0.0–7.1.0, vulnerable `minimatch` 11.0.6–11.0.9, and moderate `semver` 6.0.0–6.3.1.
+- [x] Review the grouped dependency candidate in [PR #21](https://github.com/matteojose3112-bit/aster/pull/21); its lockfile resolves `cross-spawn@7.1.2`, `minimatch@11.0.19`, and `semver@6.3.2`.
+- [ ] Obtain and pass the required PR workflow checks for PR #21 before merging or treating the audit as resolved.
+- [ ] Complete the [manual QA checklist](docs/MANUAL_QA.md), recording real browser/device results for responsive layout, keyboard access, rendered contrast, screen-reader labels, and project/contact links.
+
+At this review, eight pull requests are open. The grouped npm update overlaps with several individual dependency PRs; review the grouped candidate first and avoid merging overlapping updates independently. GitHub Pages deployment succeeded on the current main head, but it does not establish a clean dependency audit or completed manual QA.

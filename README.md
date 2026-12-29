@@ -121,14 +121,16 @@ Run these commands from the `portfolio/` directory:
 
 ```bash
 npm ci
-npm audit --audit-level=high
 npm run lint
 npm run build
+npm audit --audit-level=high
 ```
 
-The latest recorded CI security run on `master` (2026-12-21, run [#50901121533](https://github.com/matteojose3112-bit/aster/actions/runs/50901121533)) stopped at `npm audit`: it reported critical `cross-spawn`, high `minimatch`, and moderate `semver` advisories before lint and build could run. This is an unresolved dependency-tree issue, not a confirmed application-code failure. The GitHub Pages deployment completed successfully on the later `master` head (run [#50901452652](https://github.com/matteojose3112-bit/aster/actions/runs/50901452652)); deployment success does not mean the security audit passed. Review the open Dependabot updates and rerun the full checks after a compatible dependency remediation.
+The latest recorded CI run on `master` (2026-12-27, [run #32](https://github.com/matteojose3112-bit/aster/actions/runs/52172171891)) completed dependency installation, lint, and the production build successfully, then failed at the blocking audit step. The audit reported three vulnerable transitive packages: critical `cross-spawn` (7.0.0–7.1.0), `minimatch` (11.0.6–11.0.9), and moderate `semver` (6.0.0–6.3.1). The successful [GitHub Pages deployment](https://github.com/matteojose3112-bit/aster/actions/runs/52172171852) is separate evidence and does not clear the audit failure.
 
-Manual desktop/tablet/mobile, keyboard, rendered-contrast, and assistive-technology checks also remain outstanding.
+Open [PR #21](https://github.com/matteojose3112-bit/aster/pull/21) contains a candidate grouped dependency update. Its latest lockfile resolves `cross-spawn@7.1.2`, `minimatch@11.0.19`, and `semver@6.3.2`, outside the affected ranges. However, GitHub marked the PR workflow `action_required`; lint, build, and audit have not yet been verified on that candidate. Do not merge it or call the audit clean until the required checks run and pass.
+
+Manual desktop/tablet/mobile, keyboard, rendered-contrast, and assistive-technology checks also remain outstanding. The [manual QA checklist](docs/MANUAL_QA.md) records the checks without implying they have been completed.
 
 ## Project Structure
 
@@ -160,7 +162,7 @@ See [ROADMAP.md](ROADMAP.md) for planned work and [CHANGELOG.md](CHANGELOG.md) f
 
 ## Status
 
-**Ready for maintenance · Core portfolio scope complete.** The portfolio foundation, six-card collection (Aster plus five independent software projects), documentation, accessibility foundations, and configured automated deployment checks are in place. The final source-and-documentation QA review found no confirmed code defect requiring another change. Fresh lint/build execution, live desktop/tablet/mobile browser testing, rendered contrast and keyboard checks, and assistive-technology verification remain unconfirmed follow-ups. Future changes should be limited to concrete fixes, accurate project information, and meaningful case studies or work when ready.
+**Ready for maintenance · Core portfolio scope complete.** The portfolio foundation, six-card collection (Aster plus five independent software projects), documentation, accessibility foundations, and automated deployment workflow are in place. The latest CI run verified dependency installation, lint, and production build; the blocking dependency audit still fails on transitive `cross-spawn`, `minimatch`, and `semver` advisories. A candidate remediation is awaiting its required workflow checks. Live desktop/tablet/mobile browser testing, rendered contrast, keyboard, and assistive-technology verification also remain open. Future changes should be limited to concrete fixes, accurate project information, and meaningful case studies or work when ready.
 
 ## Author
 

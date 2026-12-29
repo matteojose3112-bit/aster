@@ -1,3 +1,20 @@
+## [Unreleased] — Dependency audit and manual QA review — 2026-12-28
+
+### Verified
+- Captured the latest `master` CI result (run #32): `npm ci`, ESLint, and the production build passed; `npm audit --audit-level=high` failed.
+- Recorded the exact audit findings: critical `cross-spawn` 7.0.0–7.1.0, `minimatch` 11.0.6–11.0.9, and moderate `semver` 6.0.0–6.3.1.
+- Reviewed grouped dependency PR #21. Its candidate lockfile resolves `cross-spawn@7.1.2`, `minimatch@11.0.19`, and `semver@6.3.2`; its required GitHub Actions workflow is marked `action_required`, so no PR lint/build/audit result is claimed.
+- Confirmed the GitHub Pages deployment workflow succeeded on the current main head.
+
+### Added
+- Added `docs/MANUAL_QA.md` as a practical desktop/tablet/mobile, keyboard, contrast, assistive-technology, and link-validation checklist.
+
+### Scope
+- Documentation-only maintenance. No application source, dependency manifest/lockfile, production data, or hosted settings were changed.
+- The dependency audit remains blocked pending successful checks on the candidate update. Manual browser/accessibility QA remains unperformed and open.
+
+---
+
 ## [Unreleased] — Dependency automation verification — 2026-12-20
 
 ### Verified
