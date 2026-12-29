@@ -2,7 +2,7 @@ name: CI and dependency security
 
 on:
   push:
-    branches: [master]
+    branches: [master, verify/dependabot-21]
     paths:
       - "portfolio/**"
       - ".github/workflows/ci.yml"
