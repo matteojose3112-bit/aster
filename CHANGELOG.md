@@ -1,3 +1,21 @@
+## 2026-12-29 — Dependency remediation and portfolio accuracy refresh
+
+### Verified
+- Merged the grouped dependency update after the verification PR passed lint, production build, the high-severity npm audit, and GitGuardian.
+- Main commit `f0a0477d4edb3209d5018d4281abb39886214191` passed CI [run #35](https://github.com/matteojose3112-bit/aster/actions/runs/52522276271) and Pages deployment [run #168](https://github.com/matteojose3112-bit/aster/actions/runs/52522276385).
+- Closed the duplicate grouped npm PR and older individual npm dependency PRs superseded by the merged update. Separate GitHub Actions dependency PRs #17 and #18 remain open for review.
+
+### Updated
+- Refreshed the Solution Studio portfolio card and case study to report 86 automated tests and distinguish the historical 2026-12-01 manual pass from the fresh manual release/accessibility gate.
+- Corrected the OpsFlow portfolio summary: initial hosted workspace/ownership/account foundation is configured, while newer audit/exception/automation migrations and hosted multi-identity checks remain pending.
+- Updated README, roadmap, and structured project data to match current repository evidence.
+
+### Remaining
+- Manual responsive, keyboard, rendered-contrast, and assistive-technology QA remains outstanding.
+- No production data, hosted service settings, or credentials were changed.
+
+---
+
 ## [Unreleased] — Dependency audit and manual QA review — 2026-12-28
 
 ### Verified
