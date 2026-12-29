@@ -6,7 +6,7 @@
 
 - **Repository:** https://github.com/matteojose3112-bit/solution-studio
 - **Live demo:** https://solution-studio-secb.onrender.com
-- **Status:** Deployed MVP · manual browser QA complete (2026-12-01)
+- **Status:** Deployed MVP · 86 automated tests · fresh manual release/accessibility QA pending
 - **Role:** Product development, full-stack engineering, API design, workflow design, testing, deployment, and documentation
 
 ## Problem and goals
@@ -33,14 +33,12 @@ The FastAPI application serves the frontend and API from one Render web service.
 
 ## Verification
 
-- The integrated backend test suite passed 58 tests, including API-level CSV upload/inspection/cleanup/export and TXT upload/extraction coverage.
-- GitHub Actions CI passed the backend suite and frontend JavaScript syntax checks.
-- Manual production browser QA was completed on 2026-12-01 using synthetic test content. All five studios and navigation between them were verified without visible application errors.
-- Research report generation, key points, linked references, limitation notice, and Markdown export passed.
-- Automation preview, approval checkpoint, execution log, output download, and workflow JSON export passed.
-- Development website starter generation and ZIP download passed.
-- Data Studio CSV/XLSX file selection, preview, inspection, cleanup, download, and column transformations passed.
-- Documents Studio DOCX file selection, processing, and downloaded output passed.
+- The integrated backend and Playwright regression suite now has **86 passing tests**, including API boundary cases and browser smoke coverage for all five studios.
+- The full 86-test suite and frontend JavaScript syntax checks passed in GitHub Actions [run #232](https://github.com/matteojose3112-bit/solution-studio/actions/runs/52410675509); the latest main-branch CI run [#249](https://github.com/matteojose3112-bit/solution-studio/actions/runs/52415442307) also passed.
+- Automated Chromium coverage exercises navigation, synthetic file selection/processing, downloads, Research generation, Automation approval, and Development ZIP generation.
+- An initial manual production browser pass was recorded on 2026-12-01 for the five studios, including Data and Documents file-picker workflows. That historical pass is not the current release gate.
+- A fresh manual production/accessibility pass remains open: recheck the public deployment, real browser file-picker/download behavior, keyboard-only journeys, labels and focus order, contrast, screen-reader/accessibility-tree behavior, and desktop/tablet/mobile reflow.
+- Keep `v0.1.0` as a pre-release until the fresh manual QA, portfolio assets, and final release review are complete.
 
 ## Security and limitations
 
