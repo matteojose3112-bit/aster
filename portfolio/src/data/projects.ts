@@ -48,10 +48,10 @@ export const projects: Project[] = [
     description:
       "A modular business-solutions workspace that brings practical research, document handling, data processing, text automation, and website-starter tasks together in one interface.",
     outcome:
-      "Five focused studios delivered through a FastAPI backend and lightweight JavaScript frontend. The integrated backend suite passed 58 tests, and manual production browser QA on 2026-12-01 verified all five studio workflows and navigation using synthetic content. Data and Documents file-picker upload/download were exercised successfully; research output clearly identifies supplied-source limitations. The public Render deployment may sleep on its free tier.",
+      "Five focused studios delivered through a FastAPI backend and lightweight JavaScript frontend. The integrated backend suite and Playwright browser smoke suite now cover 86 tests, including all five studios, synthetic file workflows, downloads, approval behavior, and responsive/keyboard smoke checks. The initial manual browser pass on 2026-12-01 is historical evidence; a fresh production and accessibility QA pass remains open. Research output clearly identifies supplied-source limitations. The public Render deployment may sleep on its free tier.",
     role: "Independent project · Product and workflow design · Full-stack development · API implementation · Testing · Deployment · Documentation",
-    technologies: ["Python", "FastAPI", "JavaScript", "HTML", "CSS", "pytest", "GitHub Actions", "Render"],
-    status: "Deployed MVP · manual QA complete",
+    technologies: ["Python", "FastAPI", "JavaScript", "HTML", "CSS", "pytest", "Playwright", "GitHub Actions", "Render"],
+    status: "Deployed MVP · fresh QA pending",
     featured: true,
     github: "https://github.com/matteojose3112-bit/solution-studio",
     demo: "https://solution-studio-secb.onrender.com",
@@ -63,7 +63,7 @@ export const projects: Project[] = [
     description:
       "An operations dashboard for teams that need a practical view of tasks, exceptions, account health, and performance against operating targets.",
     outcome:
-      "Supabase authentication, workspace-scoped task and exception workflows, multi-workspace switching, ownership protections, and account-management application code are merged to main and deployed. The hosted account migration has not been applied to Supabase, so account workflows remain unvalidated against the hosted database. KPI snapshots and recent activity remain illustrative; hosted multi-identity authorization and production validation are outstanding.",
+      "Supabase authentication, the initial workspace/ownership/account migrations, and the owner workspace are configured in the hosted portfolio environment; sign-in and dashboard loading have been smoke-tested. Workspace-derived operational metrics, an append-only activity ledger, reporting, exception-resolution metadata, and internal automation are implemented and tested in the repository, but their newer migrations and worker are not activated on hosted Supabase. Hosted multi-identity role checks, account CRUD permissions, workspace isolation, session security, and fresh manual accessibility QA remain outstanding.",
     role: "Independent project · Operations workflow design · Product development · Frontend engineering · Data modeling · Supabase integration",
     technologies: ["React", "TypeScript", "Vite", "Supabase", "PostgreSQL", "GitHub Actions", "GitHub Pages"],
     status: "Deployed MVP · hosted validation pending",
