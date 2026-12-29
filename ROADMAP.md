@@ -2,7 +2,7 @@
 
 Aster is the personal portfolio and development record for professional experience and independent software work. This roadmap tracks the portfolio's own scope; individual application roadmaps remain in their respective repositories.
 
-**Current status: Core scope complete · Maintenance mode; Pages deployment succeeds, dependency audit is currently blocked, manual accessibility follow-ups remain**
+**Current status: Core scope complete · Maintenance mode; dependency audit and Pages deployment verified on latest main, manual accessibility follow-ups remain**
 
 The active collection contains six project cards across six repositories: Aster, AgentForge, Solution Studio, OpsFlow, ClientPulse, and FinTrack. That is Aster plus five independent software projects. FinTrack's current card links to its standalone repository and live browser-local demo.
 
@@ -19,7 +19,7 @@ The active collection contains six project cards across six repositories: Aster,
 
 ## Phase 2 — Professional Profile & Portfolio Accuracy
 
-**Status: Lint/build and Pages deployment passed on latest main run · Dependency audit and manual verification remain open**
+**Status: Lint, build, high-severity dependency audit, and Pages deployment passed on latest main · Manual verification remains open**
 
 - [x] Present professional roles, employers, locations, dates, responsibilities, tools, and approximate impact metrics.
 - [x] Align About with Revenue Operations, Business Operations, CRM, Customer Success, and Analytics.
@@ -70,6 +70,17 @@ The active collection contains six project cards across six repositories: Aster,
 
 ---
 
+## Maintenance review — 2026-12-29
+
+- [x] Merge the grouped portfolio dependency remediation after a separate verification branch passed lint, production build, high-severity npm audit, and GitGuardian.
+- [x] Verify main commit `f0a0477d4edb3209d5018d4281abb39886214191`: CI [run #35](https://github.com/matteojose3112-bit/aster/actions/runs/52522276271) passed and Pages deployment [run #168](https://github.com/matteojose3112-bit/aster/actions/runs/52522276385) succeeded.
+- [x] Close the duplicate grouped npm PR and older individual npm PRs superseded by the merged dependency update.
+- [x] Refresh the Aster project cards to reflect Solution Studio's 86-test automated suite and fresh QA gate, and OpsFlow's hosted migration/validation boundaries.
+- [ ] Complete the documented live desktop/tablet/mobile, keyboard, rendered-contrast, and assistive-technology QA.
+- [ ] Review the separate GitHub Actions dependency updates in PRs #17 and #18; do not merge without appropriate workflow verification.
+
+Aster remains feature-frozen and in maintenance mode. The dependency audit is no longer blocked; manual accessibility QA remains the outstanding portfolio release gate.
+
 ## Closeout standard
 
 Aster should remain in maintenance mode. Reopen work only for a concrete correction, meaningful new evidence, or a clearly valuable improvement. Do not add features for their own sake.
@@ -92,7 +103,7 @@ A successful automated build or deployment is not a substitute for manual browse
 
 **Guiding principle:** Build real things. Understand what you build. Learn from what breaks. Keep improving.
 
-Review date: 2026-11-19
+Review date: 2026-12-29
 
 Latest accessibility refinements and documentation closeout are committed on `master`. Aster's core scope is complete and it remains in maintenance mode.
 
